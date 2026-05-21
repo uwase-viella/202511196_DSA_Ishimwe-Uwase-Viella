@@ -1,0 +1,14 @@
+===== 1. DATA TYPES =====
+Basic data types: int (integers), float (decimals), double (more decimals), char (single character), bool (true/false), string (text).
+
+===== 2. CONTROL FLOW =====
+Statements that control program flow: if, else, switch, break, continue. Used to make decisions in code.
+
+===== 3. LOOPS =====
+Used to repeat code: for loop (when you know how many times), while loop (check condition first), do-while loop (run at least once).
+
+===== 4. ARRAYS =====
+A collection of elements of the same type. Example: int numbers[5] = {1, 2, 3, 4, 5}; Index starts at 0.
+
+===== 5. FILE STREAMS =====
+Used to read and write files. ifstream for reading, ofstream for writing. Include the <fstream> header.

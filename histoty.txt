@@ -1,0 +1,8 @@
+===== CHAPTER 1: ORIGINS =====
+C++ was created by Bjarne Stroustrup at Bell Labs in 1979. It was originally called "C with Classes".
+
+===== CHAPTER 2: EVOLUTION =====
+In 1983 it was renamed to C++. The first standardized version was C++98. Major updates include C++11, C++14, C++17, C++20, and C++23.
+
+===== CHAPTER 3: WHY C++ IS POPULAR =====
+C++ is fast, efficient, and used in game development, operating systems, embedded systems, and financial trading platforms.
